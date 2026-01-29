@@ -1,0 +1,70 @@
+.ReservatiSection {
+  padding: 80px 0;
+}
+.ReservatiSection .container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+.ReservatiSection .container form .row {
+  display: flex;
+  align-items: start;
+  gap: 30px;
+}
+.ReservatiSection .container form .column {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+}
+.ReservatiSection .container form .column input {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+.ReservatiSection .container form .column input:focus {
+  border: 1px solid rgb(80, 160, 108);
+}
+.ReservatiSection .container form  button {
+  margin-top: 20px;
+  width: 180px;
+  color: rgb(255, 255, 255);
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 4px;
+  text-align: center;
+  padding: 15px;
+  background: rgb(80, 160, 108);
+  border: none;
+  border-radius: 3px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.ReservatiSection .container form  button:hover {
+  background: rgb(85, 184, 120);
+}
+
+.ReservatiSection .container .hours h1 {
+  font-weight: 900;
+  font-size: 24px;
+  text-align: center;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  color: var(--dark-text);
+}
+.ReservatiSection .container .hours li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--dark-text);
+}
+@media (max-width: 992px) {
+  .ReservatiSection .container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 576px) {
+  .ReservatiSection .container form  .row {
+    flex-direction: column;
+  }
+}

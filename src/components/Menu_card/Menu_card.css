@@ -1,0 +1,17 @@
+.MenuCard {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+}
+.MenuCard img {
+  width: 100%;
+}
+.MenuCard p {
+  text-align: center;
+  padding: 7px 0;
+  font-size: 30px;
+  font-weight: 900;
+  width: 100%;
+  background-color: #d30f22;
+  color: white;
+}

@@ -1,0 +1,20 @@
+.BreadSection {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  position: relative;
+}
+.BreadSection .container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.BreadSection .BreadSection-image img {
+  width: 50%;
+}
+@media (max-width: 992px) {
+  .BreadSection .container {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,28 @@
+.FeaturedSection {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.FeaturedSection .container {
+  display: grid;
+  grid-template-columns: 1fr 500px;
+  align-items: center;
+  gap: 50px;
+}
+
+.FeaturedSection .FeaturedSection-image {
+  max-width: 500px;
+}
+.FeaturedSection .FeaturedSection-image img {
+  width: 100%;
+}
+@media (max-width: 992px) {
+  .FeaturedSection .container {
+    grid-template-columns: auto;
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+.FeaturedSection .FeaturedSection-image {
+  max-width: 300px;
+}
+}

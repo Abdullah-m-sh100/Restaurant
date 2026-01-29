@@ -1,0 +1,38 @@
+.Hero {
+  background: url(../../assets/steak.jpg);
+  min-height: calc(100vh - 76px);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.Hero .hero-texts {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid white;
+  z-index: 200;
+}
+.Hero .hero-texts h1 {
+  font-size: 100px;
+  font-family: var(--playball-font);
+}
+.Hero .hero-texts p {
+  font-size: 30px;
+  font-style: italic;
+  text-transform: capitalize;
+}
+@media (max-width: 992px) {
+  .Hero .hero-texts h1 {
+    font-size: 60px;
+  }
+  .Hero .hero-texts p {
+  font-size: 20px;
+
+}
+}

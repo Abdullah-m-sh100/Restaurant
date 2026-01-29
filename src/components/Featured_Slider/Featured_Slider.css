@@ -1,0 +1,14 @@
+.FeaturedSlider .swiper-pagination-bullet{
+    background-color: transparent;
+    width: 10px ;
+    height: 10px ;
+    border: 2px solid white;
+  
+}
+.FeaturedSlider .swiper-pagination-bullet.swiper-pagination-bullet-active{
+    background-color: white;
+}
+.FeaturedSlider img {
+    width: 100%;
+    height: 100%;  
+}

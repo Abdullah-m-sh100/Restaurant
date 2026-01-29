@@ -1,0 +1,29 @@
+.About {
+  padding-top: 125px;
+  padding-bottom: 125px;
+}
+.About .container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.About .about-image {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 5px;
+}
+.About .about-image img {
+  width: 250px;
+  height: 220px;
+}
+@media (max-width: 992px) {
+  .About .container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 576px) {
+  .About .about-image img {
+    width: 160px;
+    height: 150px;
+  }
+}

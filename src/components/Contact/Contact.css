@@ -1,0 +1,50 @@
+.Contact .contact-info {
+  background-color: black;
+  color: white;
+  padding: 80px;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px 200px;
+}
+.Contact .contact-info h1 {
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-align: center;
+  color: rgb(85, 184, 120);
+}
+.Contact .contact-info .apps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 30px;
+}
+.Contact .contact-info .apps span {
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Contact .contact-info .apps span:hover {
+  color: rgb(85, 184, 120);
+}
+.Contact .contact-info .number p {
+  letter-spacing: 5px;
+  font-size: 20px;
+}
+@media (max-width: 992px) {
+  .Contact .contact-info h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  .Contact .contact-info .apps {
+    font-size: 20px;
+    gap: 15px;
+  }
+  .Contact .contact-info .number p {
+    width: 100%;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+}
