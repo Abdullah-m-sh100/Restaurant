@@ -1,0 +1,20 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 28px 20px;
+  text-align: center;
+  color: rgb(255 255 255 / 0.7);
+  background: #000;
+  border-top: 1px solid rgb(255 255 255 / 0.08);
+  font-size: 0.875rem;
+}
+.footer .footer-logo {
+  font-family: var(--pacifico-font);
+  font-size: 1.5rem;
+  color: #fff;
+}
+.footer .footer-logo:hover {
+  color: var(--green-color);
+}

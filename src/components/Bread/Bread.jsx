@@ -1,15 +1,10 @@
-import "./Bread.css";
+import Banner from "../Banner/Banner";
+import image from "../../assets/breakfast.webp";
 
-const Bread = () => {
-  return (
-    <div className="Bread" id="bread">
-      <div className="image-section">
-        <p>
-          Our Breakfast <span>Menu</span>
-        </p>
-      </div>
-    </div>
-  );
-};
+const Bread = () => (
+  <Banner id="bread" image={image} parallax>
+    Our Breakfast <span>Menu</span>
+  </Banner>
+);
 
 export default Bread;

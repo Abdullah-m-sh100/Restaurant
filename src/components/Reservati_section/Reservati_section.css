@@ -1,70 +1,52 @@
 .ReservatiSection {
-  padding: 80px 0;
+  padding: clamp(64px, 9vw, 100px) 0;
+  background: var(--cream);
 }
 .ReservatiSection .container {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  gap: 30px;
-}
-.ReservatiSection .container form .row {
-  display: flex;
   align-items: start;
-  gap: 30px;
+  gap: 28px;
 }
-.ReservatiSection .container form .column {
-  display: flex;
-  align-items: start;
-  flex-direction: column;
-  gap: 25px;
-  width: 100%;
+.ReservatiSection .hours {
+  padding: clamp(22px, 3vw, 32px);
+  color: #fff;
+  background: var(--main-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
 }
-.ReservatiSection .container form .column input {
-  width: 100%;
-  padding: 18px;
-  border: 1px solid #ccc;
-  outline: none;
-}
-.ReservatiSection .container form .column input:focus {
-  border: 1px solid rgb(80, 160, 108);
-}
-.ReservatiSection .container form  button {
-  margin-top: 20px;
-  width: 180px;
-  color: rgb(255, 255, 255);
-  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 4px;
-  text-align: center;
-  padding: 15px;
-  background: rgb(80, 160, 108);
-  border: none;
-  border-radius: 3px;
-  outline: none;
-  cursor: pointer;
-  transition: 0.3s;
-}
-.ReservatiSection .container form  button:hover {
-  background: rgb(85, 184, 120);
-}
-
-.ReservatiSection .container .hours h1 {
+.ReservatiSection .hours h2 {
+  margin-bottom: 8px;
+  padding-bottom: 16px;
+  font-size: 1.5rem;
   font-weight: 900;
-  font-size: 24px;
+  letter-spacing: 0.08em;
   text-align: center;
-  padding-bottom: 20px;
-  margin-bottom: 20px;
-  border-bottom: 1px solid #eee;
-  color: var(--dark-text);
+  text-transform: uppercase;
+  color: var(--green-color);
+  border-bottom: 1px solid rgb(255 255 255 / 0.14);
 }
-.ReservatiSection .container .hours li {
-  padding: 10px 0;
-  border-bottom: 1px solid var(--dark-text);
+.ReservatiSection .hours li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 13px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
+}
+.ReservatiSection .hours li:last-child {
+  border-bottom: 0;
+}
+.ReservatiSection .hours .days {
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.62);
+}
+.ReservatiSection .hours .time {
+  font-weight: 700;
 }
 @media (max-width: 992px) {
   .ReservatiSection .container {
     grid-template-columns: 1fr;
-  }
-}
-@media (max-width: 576px) {
-  .ReservatiSection .container form  .row {
-    flex-direction: column;
   }
 }

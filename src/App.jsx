@@ -1,5 +1,5 @@
-import "./App.css";
-import Navbar from "./components/navbar/navbar";
+import { useEffect } from "react";
+import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
 import Pricing from "./components/Pricing/Pricing";
@@ -16,24 +16,54 @@ import Contact from "./components/Contact/Contact";
 import ContactForm from "./components/Contact_form/Contact_form";
 import Footer from "./components/Footer/Footer";
 
+// Fades elements in once as they scroll into view (see [data-reveal] in index.css)
+function useScrollReveal() {
+  useEffect(() => {
+    const items = document.querySelectorAll("[data-reveal]");
+    if (!("IntersectionObserver" in window)) {
+      items.forEach((el) => el.classList.add("in"));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+    );
+    items.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+}
+
 function App() {
+  useScrollReveal();
   return (
     <>
+      <a className="skip-link" href="#about">
+        Skip to content
+      </a>
       <Navbar />
-      <Hero />
-      <About />
-      <Pricing />
-      <Menu />
-      <Beer />
-      <BeerSection />
-      <Bread />
-      <BreadSection />
-      <Featured />
-      <FeaturedSection />
-      <Reservati />
-      <ReservatiSection />
-      <Contact />
-      <ContactForm />
+      <main>
+        <Hero />
+        <About />
+        <Pricing />
+        <Menu />
+        <Beer />
+        <BeerSection />
+        <Bread />
+        <BreadSection />
+        <Featured />
+        <FeaturedSection />
+        <Reservati />
+        <ReservatiSection />
+        <Contact />
+        <ContactForm />
+      </main>
       <Footer />
     </>
   );

@@ -1,15 +1,10 @@
-import './Reservati.css';
+import Banner from "../Banner/Banner";
+import image from "../../assets/bread.webp";
 
-const Reservati = () => {
-  return (
-    <div className="Reservati" id='reservati'>
-      <div className="image-section">
-        <p>
-          Reserve a Table!
-        </p>
-      </div>
-    </div>
-  );
-};
+const Reservati = () => (
+  <Banner id="reservati" image={image} parallax>
+    Reserve a Table!
+  </Banner>
+);
 
 export default Reservati;

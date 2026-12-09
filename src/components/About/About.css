@@ -1,29 +1,39 @@
 .About {
-  padding-top: 125px;
-  padding-bottom: 125px;
+  padding: clamp(72px, 10vw, 125px) 0;
+  background: var(--cream);
 }
 .About .container {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
-  gap: 50px;
+  gap: clamp(32px, 6vw, 72px);
 }
 .About .about-image {
   display: grid;
-  grid-template-columns: auto auto;
-  gap: 5px;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
 }
 .About .about-image img {
-  width: 250px;
-  height: 220px;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+/* Staggered collage */
+.About .about-image img:nth-child(even) {
+  margin-top: 28px;
+}
+.About .about-image img:nth-child(odd) {
+  margin-bottom: 28px;
 }
 @media (max-width: 992px) {
   .About .container {
-    flex-direction: column;
+    grid-template-columns: 1fr;
   }
-}
-@media (max-width: 576px) {
-  .About .about-image img {
-    width: 160px;
-    height: 150px;
+  .About .about-image {
+    max-width: 520px;
+    margin: 0 auto;
   }
 }

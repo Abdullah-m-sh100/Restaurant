@@ -1,20 +1,35 @@
 .BreadSection {
-  padding-top: 100px;
-  padding-bottom: 100px;
-  position: relative;
+  padding: clamp(72px, 9vw, 100px) 0;
+  background: var(--cream);
 }
 .BreadSection .container {
   display: grid;
-  grid-template-columns: 1fr 1.5fr;
+  grid-template-columns: 1fr 1.2fr;
   align-items: center;
-  gap: 50px;
+  gap: clamp(32px, 6vw, 72px);
 }
-
+.BreadSection .BreadSection-image {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
 .BreadSection .BreadSection-image img {
-  width: 50%;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-md);
+}
+.BreadSection .BreadSection-image img:last-child {
+  margin-top: 40px;
 }
 @media (max-width: 992px) {
   .BreadSection .container {
     grid-template-columns: 1fr;
+  }
+  .BreadSection .BreadSection-image {
+    max-width: 520px;
+    margin: 0 auto;
   }
 }

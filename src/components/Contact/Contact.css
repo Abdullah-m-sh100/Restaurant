@@ -1,50 +1,53 @@
 .Contact .contact-info {
-  background-color: black;
-  color: white;
-  padding: 80px;
   display: flex;
-  align-items: start;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 30px 200px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 36px clamp(48px, 12vw, 200px);
+  padding: clamp(56px, 8vw, 80px) 20px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgb(155 232 103 / 0.12), transparent 55%),
+    var(--darker);
 }
-.Contact .contact-info h1 {
-  font-size: 40px;
+.Contact .contact-info h2 {
+  margin-bottom: 24px;
+  font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
   font-weight: 900;
-  margin-bottom: 30px;
+  letter-spacing: 0.06em;
   text-align: center;
-  color: rgb(85, 184, 120);
+  text-transform: uppercase;
+  color: var(--green-color);
 }
 .Contact .contact-info .apps {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  font-size: 30px;
+  gap: 14px;
 }
 .Contact .contact-info .apps span {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  font-size: 22px;
+  border: 1.5px solid rgb(255 255 255 / 0.25);
+  border-radius: 50%;
   cursor: pointer;
-  transition: 0.3s;
+  transition:
+    background-color 0.25s var(--ease),
+    color 0.25s var(--ease),
+    border-color 0.25s var(--ease),
+    transform 0.25s var(--ease);
 }
 .Contact .contact-info .apps span:hover {
-  color: rgb(85, 184, 120);
+  color: var(--main-dark);
+  background: var(--green-color);
+  border-color: var(--green-color);
+  transform: translateY(-3px);
 }
 .Contact .contact-info .number p {
-  letter-spacing: 5px;
-  font-size: 20px;
-}
-@media (max-width: 992px) {
-  .Contact .contact-info h1 {
-    font-size: 30px;
-    margin-bottom: 10px;
-  }
-  .Contact .contact-info .apps {
-    font-size: 20px;
-    gap: 15px;
-  }
-  .Contact .contact-info .number p {
-    width: 100%;
-  letter-spacing: 3px;
-  font-size: 15px;
-}
+  text-align: center;
+  font-size: clamp(1rem, 0.9rem + 0.6vw, 1.25rem);
+  letter-spacing: 0.2em;
 }

@@ -1,15 +1,10 @@
-import './Featured.css'
+import Banner from "../Banner/Banner";
+import image from "../../assets/featured.webp";
 
-const Featured = () => {
-  return (
-    <div className="Featured" id='featured'>
-      <div className="image-section">
-        <p>
-          Our Featured Dishes <span>Menu</span>
-        </p>
-      </div>
-    </div>
-  );
-};
+const Featured = () => (
+  <Banner id="featured" image={image}>
+    Our Featured Dishes <span>Menu</span>
+  </Banner>
+);
 
 export default Featured;

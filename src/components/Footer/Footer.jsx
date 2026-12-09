@@ -1,14 +1,14 @@
-import React from 'react';
+import "./Footer.css";
 
 const Footer = () => {
-    return (
-        <div className="footer" style={{backgroundColor: 'black', color: '#fff', textAlign: 'center', padding: '20px 0'}}>
-            <p>
-                Built With Care By Abdullah Abu Sahmluh &copy; 2025
-            </p>
-            
-        </div>
-    );
-}
+  return (
+    <footer className="footer">
+      <a className="footer-logo" href="#hero">
+        Simple Table
+      </a>
+      <p>Built With Care By Abdullah Abu Sahmluh &copy; 2025</p>
+    </footer>
+  );
+};
 
 export default Footer;

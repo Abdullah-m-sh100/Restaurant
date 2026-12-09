@@ -1,15 +1,10 @@
-import "./Pricing.css";
+import Banner from "../Banner/Banner";
+import image from "../../assets/pricing.webp";
 
-const Pricing = () => {
-  return (
-    <div className="Pricing" id="pricing">
-      <div className="image-section">
-        <p>
-          <span>Affordable</span> pricing
-        </p>
-      </div>
-    </div>
-  );
-};
+const Pricing = () => (
+  <Banner id="pricing" image={image} parallax>
+    <span>Affordable</span> pricing
+  </Banner>
+);
 
 export default Pricing;

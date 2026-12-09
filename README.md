@@ -1,4 +1,4 @@
-# Restaurant
+# Simple Table
 
 
 A modern and responsive restaurant website designed to showcase the menu, restaurant details, opening hours, and contact information.

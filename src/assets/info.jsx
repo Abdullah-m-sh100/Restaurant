@@ -23,7 +23,7 @@ export  let Menu_info = [
   {
     id:3,
     image: food_3,
-    price: "18",
+    price: "$18",
     category: "Dinner",
   },
   {
@@ -48,13 +48,13 @@ export  let Menu_info = [
     id: 7,
     image: food_7,
     price: "$15",
-    category: "Desert",
+    category: "Dessert",
   },
   {
     id: 8,
     image: food_8,
     price: "$15",
-    category: "Desert",
+    category: "Dessert",
   },
 
 ];

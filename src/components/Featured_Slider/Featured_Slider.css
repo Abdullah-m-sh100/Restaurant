@@ -1,14 +1,21 @@
-.FeaturedSlider .swiper-pagination-bullet{
-    background-color: transparent;
-    width: 10px ;
-    height: 10px ;
-    border: 2px solid white;
-  
+.FeaturedSlider {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
 }
-.FeaturedSlider .swiper-pagination-bullet.swiper-pagination-bullet-active{
-    background-color: white;
+.FeaturedSlider .swiper-slide img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
 }
-.FeaturedSlider img {
-    width: 100%;
-    height: 100%;  
+.FeaturedSlider .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: transparent;
+  border: 2px solid #fff;
+  opacity: 1;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.4);
+}
+.FeaturedSlider .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background-color: #fff;
 }

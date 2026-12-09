@@ -5,33 +5,36 @@ import { FaLinkedinIn } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import { TfiGithub } from "react-icons/tfi";
 
+const SOCIALS = [
+  { label: "Twitter", icon: FaTwitter },
+  { label: "LinkedIn", icon: FaLinkedinIn },
+  { label: "Email", icon: MdEmail },
+  { label: "GitHub", icon: TfiGithub },
+];
+
 const Contact = () => {
   return (
-    <div className="Contact" id="contact">
+    <section className="Contact" id="contact">
       <div className="contact-info">
-        <div className="follow">
-          <h1>FOLLOW</h1>
+        <div className="follow" data-reveal>
+          <h2>Follow</h2>
           <div className="apps">
-            <span>
-              <FaTwitter />
-            </span>
-            <span>
-              <FaLinkedinIn />
-            </span>
-            <span>
-              <MdEmail />
-            </span>
-            <span>
-              <TfiGithub />
-            </span>
+            {SOCIALS.map((s) => {
+              const Icon = s.icon;
+              return (
+                <span key={s.label} role="img" aria-label={s.label}>
+                  <Icon />
+                </span>
+              );
+            })}
           </div>
         </div>
-        <div className="number">
-          <h1>OR DIAL</h1>
+        <div className="number" data-reveal style={{ "--d": "0.1s" }}>
+          <h2>Or dial</h2>
           <p>+(941) 883-335-6524</p>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

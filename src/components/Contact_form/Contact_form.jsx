@@ -1,24 +1,34 @@
-import './Contact_form.css'
+import "./Contact_form.css";
 
 const ContactForm = () => {
   return (
-    <div className="ContactForm">
+    <section className="ContactForm">
       <div className="container">
-        <form action="">
-          <div className="row">
-            <div className="column">
-              <input type="text" placeholder="Name" />
-              <input type="email" placeholder="Email" />
-              <input type="text" placeholder="Subject" />
-            </div>
-            <div className="column">
-              <textarea name="" id="" placeholder="Message"></textarea>
-            </div>
+        <form className="form-card" action="" data-reveal>
+          <div className="form-grid">
+            <label className="field">
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Name" autoComplete="name" required />
+            </label>
+            <label className="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="Email" autoComplete="email" required />
+            </label>
+            <label className="field full">
+              <span>Subject</span>
+              <input type="text" name="subject" placeholder="Subject" />
+            </label>
+            <label className="field full">
+              <span>Message</span>
+              <textarea name="message" placeholder="Message" required></textarea>
+            </label>
           </div>
-          <button>Send Message</button>
+          <button type="submit" className="btn btn-primary">
+            Send Message
+          </button>
         </form>
       </div>
-    </div>
+    </section>
   );
 };
 

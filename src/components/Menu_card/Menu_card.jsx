@@ -1,11 +1,21 @@
-import './Menu_card.css'
+import "./Menu_card.css";
 
-const MenuCard = ({ prop }) => {
+const MenuCard = ({ prop, index = 0 }) => {
   return (
-    <div className="MenuCard">
-      <img src={prop.image} alt="" />
-      <p>{prop.price}</p>
-    </div>
+    <figure className="MenuCard" style={{ "--i": index }}>
+      <div className="thumb">
+        <img
+          src={prop.image}
+          alt={`${prop.category} dish`}
+          width="480"
+          height="384"
+          loading="lazy"
+          decoding="async"
+        />
+        <span className="category">{prop.category}</span>
+      </div>
+      <figcaption>{prop.price}</figcaption>
+    </figure>
   );
 };
 
